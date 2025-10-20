@@ -83,7 +83,7 @@ class MyApp extends StatelessWidget {
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
           foregroundColor: Colors.black,
-          backgroundColor: primarySeedColor.shade200,
+          backgroundColor: primarySeedColor,
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
           padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
           textStyle: GoogleFonts.roboto(fontSize: 16, fontWeight: FontWeight.w500),
@@ -133,11 +133,11 @@ class MyHomePage extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: <Widget>[
-            Text('Welcome!', style: Theme.of(context).textTheme.displayLarge),
+            Text('Halo!', style: Theme.of(context).textTheme.displayLarge),
             const SizedBox(height: 20),
-            Text('This text uses a custom font.', style: Theme.of(context).textTheme.bodyMedium),
+            Text('Teks ini menggunakan font kustom.', style: Theme.of(context).textTheme.bodyMedium),
             const SizedBox(height: 30),
-            ElevatedButton(onPressed: () {}, child: const Text('Press Me')),
+            ElevatedButton(onPressed: () {}, child: const Text('Tekan Saya')),
           ],
         ),
       ),
